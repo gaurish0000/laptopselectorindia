@@ -1,0 +1,6 @@
+{
+  "name": "Vela — India Laptop Spec Guide & Catalog",
+  "description": "Minimalist laptop specification advisor and complete catalog of the latest laptop models available in India, with prices in Indian Rupees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
